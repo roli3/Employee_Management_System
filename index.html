@@ -8,23 +8,8 @@
 </head>
 <body>
 
-    <!-- <header>
-        <h1>Employee Management System</h1>
-
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Employees</a></li>
-                <li><a href="#">Register</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
-    </header> -->
     <header>
-
         <h1>Employee Management System</h1>
-
-        <button class="menu-btn">☰</button>
 
         <nav>
             <ul>
@@ -93,11 +78,11 @@
 
             <input
                 type="text"
-                id="search"
                 placeholder="Search by name or department"
+                disabled
             >
 
-            
+            <small>Search functionality will be added in Phase 3.</small>
 
         </section>
 
@@ -123,9 +108,37 @@
 
                     </thead>
 
-                    <tbody id="employeeTableBody">
+                    <tbody>
 
-                        
+                        <tr>
+                            <td>101</td>
+                            <td>Rahul Sharma</td>
+                            <td>rahul@email.com</td>
+                            <td>IT</td>
+                            <td>Frontend Developer</td>
+                            <td>₹50,000</td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>102</td>
+                            <td>Priya Verma</td>
+                            <td>priya@email.com</td>
+                            <td>HR</td>
+                            <td>HR Manager</td>
+                            <td>₹55,000</td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>103</td>
+                            <td>Amit Singh</td>
+                            <td>amit@email.com</td>
+                            <td>Finance</td>
+                            <td>Accountant</td>
+                            <td>₹48,000</td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
 
                     </tbody>
 
