@@ -1,9 +1,12 @@
+// Array to store employee records
 let employees = [];
 
+// Selecting elements
 const employeeForm = document.getElementById("employeeForm");
 const tableBody = document.getElementById("employeeTableBody");
-const searchInput = document.getElementById("search");
+const searchInput = document.querySelector("#search");
 
+// Add new employee
 employeeForm.addEventListener("submit", function (event) {
 
     event.preventDefault();
@@ -25,6 +28,7 @@ employeeForm.addEventListener("submit", function (event) {
 
 });
 
+// Display employees in the table
 function displayEmployees(employeeArray) {
 
     tableBody.innerHTML = "";
@@ -51,6 +55,7 @@ function displayEmployees(employeeArray) {
 
 }
 
+// Delete employee
 function deleteEmployee(index) {
 
     employees.splice(index, 1);
@@ -59,6 +64,7 @@ function deleteEmployee(index) {
 
 }
 
+// Search employee by name or department
 searchInput.addEventListener("keyup", function () {
 
     const value = searchInput.value.toLowerCase();
